@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>医学AI智能助手</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>医学AI智能助手</h1>
+            <p>专业医学知识问答与前沿文献整合系统</p>
+        </header>
+
+        <div class="main-content">
+            <div class="chat-container">
+                <div class="chat-history" id="chatHistory">
+                    <!-- 对话记录将在这里显示 -->
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            欢迎使用医学AI智能助手！我能够为您提供专业的医学知识问答、前沿文献解读和渐进式学习指导。请问您想了解什么内容？
+                        </div>
+                        <div class="message-time">现在</div>
+                    </div>
+                </div>
+                
+                <div class="input-area">
+                    <div class="knowledge-base-section">
+                        <h3>相关知识检索</h3>
+                        <div class="knowledge-base-content" id="knowledgeBaseContent">
+                            <p>暂无检索内容</p>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input-section">
+                        <textarea 
+                            id="userInput" 
+                            placeholder="请输入您的医学相关问题..." 
+                            rows="3"
+                        ></textarea>
+                        <button id="sendButton">发送</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
