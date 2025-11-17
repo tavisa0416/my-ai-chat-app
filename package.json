@@ -9,7 +9,8 @@
     "deploy-mcp": "node deploy-with-mcp.js",
     "start-mcp": "node start-mcp-server.js",
     "deploy-vercel": "node deploy-to-vercel.js",
-    "deploy-token": "node vercel-deploy-token.js"
+    "deploy-token": "node vercel-deploy-token.js",
+    "deploy-simple": "node deploy-vercel-simple.js"
   },
   "keywords": [],
   "author": "",

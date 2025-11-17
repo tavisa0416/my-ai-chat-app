@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>医学AI智能助手测试</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: #0a2a0a;
+            min-height: 100vh;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #2e8b57;
+        }
+        .test-case {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background: #f8f8f8;
+        }
+        .question {
+            font-weight: bold;
+            color: #2e8b57;
+            margin-bottom: 10px;
+        }
+        .answer {
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            border-left: 4px solid #2e8b57;
+        }
+        button {
+            background: #2e8b57;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #3ca368;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>医学AI智能助手测试</h1>
+        <p>点击下面的按钮测试AI助手的回答能力：</p>
+        
+        <div class="test-case">
+            <div class="question">问题1: 什么是精准医学？</div>
+            <div class="answer" id="answer1">点击下面按钮获取答案</div>
+        </div>
+        
+        <div class="test-case">
+            <div class="question">问题2: 糖尿病的治疗方法有哪些？</div>
+            <div class="answer" id="answer2">点击下面按钮获取答案</div>
+        </div>
+        
+        <div class="test-case">
+            <div class="question">问题3: 人体九大系统包括哪些？</div>
+            <div class="answer" id="answer3">点击下面按钮获取答案</div>
+        </div>
+        
+        <button onclick="runTest()">测试AI助手</button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // 测试函数
+        async function runTest() {
+            // 问题1
+            const answer1 = await getAIResponse("什么是精准医学？");
+            document.getElementById("answer1").textContent = answer1;
+            
+            // 问题2
+            const answer2 = await getAIResponse("糖尿病的治疗方法有哪些？");
+            document.getElementById("answer2").textContent = answer2;
+            
+            // 问题3
+            const answer3 = await getAIResponse("人体九大系统包括哪些？");
+            document.getElementById("answer3").textContent = answer3;
+        }
+    </script>
+</body>
+</html>

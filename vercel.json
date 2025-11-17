@@ -12,5 +12,11 @@
       "dest": "/index.html"
     }
   ],
-  "name": "medical-ai-chat-app"
+  "name": "medical-ai-chat-app",
+  "github": {
+    "silent": true
+  },
+  "env": {
+    "VERCEL_ENV": "production"
+  }
 }
